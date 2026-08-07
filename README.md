@@ -5,7 +5,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-2.0+-green.svg)
 ![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen.svg)
 
-Projeto de Ciência de Dados e **People Analytics** focado em prever a rotatividade de funcionários (Turnover Voluntário) e identificar os principais fatores que motivam pedidos de demissão. 
+Projeto  **People Analytics** focado em prever a rotatividade de funcionários (Turnover Voluntário) e identificar os principais fatores que motivam pedidos de demissão. 
 
 O projeto utiliza um pipeline modular de Machine Learning com **Regressão Logística**, tratando variáveis numéricas e categóricas, e aplica **Threshold Tuning** ajustado à realidade e custos do negócio de Recursos Humanos.
 
